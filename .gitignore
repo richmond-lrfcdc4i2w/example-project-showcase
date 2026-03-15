@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# logs
+*.log
+
+# env
+.env
+.env.local
+
+# editors
+.vscode/
+.idea/
+
+# dependencies
+node_modules/
+
+# build
+.next/
+dist/
+coverage/
